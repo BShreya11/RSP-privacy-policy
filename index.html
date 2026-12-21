@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rydex – Rider safety app</title>
+<meta name="description" content="Rydex is a rider safety app that connects to a helmet patch, detects falls and alerts your emergency contacts.">
+<style>
+  :root { --bg:#ffffff; --fg:#1c1b22; --muted:#5d5a6b; --accent:#6d4aa8; --line:#e4e0ee; --card:#f6f3fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e0d14; --fg:#ecebf3; --muted:#a8a5b8; --accent:#b79cf0; --line:#2a2838; --card:#181624; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:2.2rem; margin:0 0 6px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; }
+  .tag { color:var(--muted); font-size:1.1rem; margin:0 0 24px; }
+  a { color:var(--accent); }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Rydex</h1>
+  <p class="tag">A rider safety app that detects falls and alerts the people you choose.</p>
+
+  <p>Rydex is a mobile app for riders. It connects to a Rydex helmet patch over Bluetooth, detects when a fall may have happened, and helps notify your emergency contacts so that help can reach you sooner.</p>
+
+  <h2>What Rydex does</h2>
+  <ul>
+    <li><strong>Fall detection:</strong> connects to your patch and records fall events.</li>
+    <li><strong>Emergency contacts:</strong> keep the people to notify in one place.</li>
+    <li><strong>Rider profiles:</strong> manage your profile and the riders on your account.</li>
+    <li><strong>Fall history:</strong> review past events, including where a fall was detected.</li>
+    <li><strong>Google Drive backup (optional):</strong> back up your data and restore it on a new phone.</li>
+  </ul>
+
+  <h2>How Rydex uses Google user data</h2>
+  <div class="box">
+    <p>You can sign in with Google. Rydex uses your Google email, name and profile photo to set up your account on your phone.</p>
+    <p>If you turn on backup, Rydex uses the Google Drive <em>app data folder</em> to store one backup file of your profile, riders, emergency contacts and fall history. Only Rydex can open this hidden folder, and Rydex cannot see your other Drive files. The backup is stored in your own Google Drive and is not sent to us.</p>
+    <p>Read the full details in our <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>Your data stays on your phone and, if you choose, in your own Google Drive. We do not sell it or use it for advertising. See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or support: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+
+  <footer>
+    &copy; 2026 YOUR_NAME_OR_COMPANY &middot; <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
